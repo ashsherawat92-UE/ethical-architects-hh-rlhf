@@ -6,7 +6,7 @@ Analysis code and results for **Project 14** of the PW26 elective *AI, Power & R
 **Anchor paper:** Dahlgren Lindström et al. (2025), *Helpful, harmless, honest? Sociotechnical limits of AI alignment and safety through RLHF*, [10.1007/s10676-025-09837-2](https://doi.org/10.1007/s10676-025-09837-2). Closest dataset audit: Chehbouni et al. (2025), *Beyond the Safety Bundle*.
 **Dataset:** [Anthropic/hh-rlhf](https://huggingface.co/datasets/Anthropic/hh-rlhf) (MIT), `helpful-base` and `harmless-base` test splits, pinned revision `d8d97fe9e96fcd19cc8fc31bd04ee393422abfbb`
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24090950.svg)](https://doi.org/10.5281/zenodo.24090950)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24475654.svg)](https://doi.org/10.5281/zenodo.24475654)
 
 ## What the study measures
 
