@@ -1,4 +1,4 @@
-# Ethical justification and value tensions in AI preference data
+# Lexical patterns and measurement sensitivity in AI preference data: analysis code and results for the Anthropic HH-RLHF test splits
 
 Analysis code and results for **Project 14** of the PW26 elective *AI, Power & Responsibility: Governing Intelligence* — Team Ethical Architects (Agathiyan Akilan, Ashwani Sherawat).
 
